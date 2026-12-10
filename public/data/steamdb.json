@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-12-09T18:52:37.692640+00:00",
+  "generatedAt": "2026-12-10T08:01:07.665136+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -54,9 +54,9 @@
       "game": "Apex Legends",
       "appId": 1172470,
       "steamDbUrl": "https://steamdb.info/app/1172470/",
-      "latestPatchTitle": "Apex Legends™: Winter Express Event",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567593082",
-      "latestPatchPublishedAt": "2026-12-08T21:29:27+00:00",
+      "latestPatchTitle": "Apex Legends: Latest Update - 12/09/2026",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137111927",
+      "latestPatchPublishedAt": "2026-12-09T21:08:35+00:00",
       "status": "ok"
     },
     {
@@ -333,18 +333,18 @@
       "game": "Palworld",
       "appId": 1623730,
       "steamDbUrl": "https://steamdb.info/app/1623730/",
-      "latestPatchTitle": "Palworld Side by Side update launches December 15",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/GamingOnLinux/1851095567576920",
-      "latestPatchPublishedAt": "2026-12-04T08:19:08+00:00",
+      "latestPatchTitle": "Palworld осталась без крупных игровых наград в 2026 году - Pocketpair надеется на поддержку фанатов в Steam Awards",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137113380",
+      "latestPatchPublishedAt": "2026-12-10T07:29:38+00:00",
       "status": "ok"
     },
     {
       "game": "Rainbow Six Siege",
       "appId": 359550,
       "steamDbUrl": "https://steamdb.info/app/359550/",
-      "latestPatchTitle": "German Ubisoft employees pen scathing open letter over the studio's RTO mandate, claiming staff were \"discouraged from taking legal action against\" the company",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/Rock, Paper, Shotgun/1851095567574813",
-      "latestPatchPublishedAt": "2026-12-03T19:07:00+00:00",
+      "latestPatchTitle": "Владельцы Radeon RX 9070 XT получают временные блокировки в Rainbow Six Siege из-за постоянных вылетов игры",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137113286",
+      "latestPatchPublishedAt": "2026-12-10T06:54:30+00:00",
       "status": "ok"
     },
     {
