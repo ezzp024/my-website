@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-12-17T18:04:27.922313+00:00",
+  "generatedAt": "2026-12-17T21:58:36.020678+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -36,9 +36,9 @@
       "game": "Active Matter",
       "appId": 2887580,
       "steamDbUrl": "https://steamdb.info/app/2887580/",
-      "latestPatchTitle": "Update 0.5.0.94",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137118538",
-      "latestPatchPublishedAt": "2026-12-11T09:26:16+00:00",
+      "latestPatchTitle": "New Year Sale!",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463732664",
+      "latestPatchPublishedAt": "2026-12-17T18:19:33+00:00",
       "status": "ok"
     },
     {
@@ -171,9 +171,9 @@
       "game": "DayZ",
       "appId": 221100,
       "steamDbUrl": "https://steamdb.info/app/221100/",
-      "latestPatchTitle": "DayZ Christmas 2026",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137129218",
-      "latestPatchPublishedAt": "2026-12-14T13:23:17+00:00",
+      "latestPatchTitle": "Steam Winter Sale",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463732351",
+      "latestPatchPublishedAt": "2026-12-17T18:05:56+00:00",
       "status": "ok"
     },
     {
@@ -214,20 +214,20 @@
     },
     {
       "game": "EFT",
-      "appId": 1145030,
-      "steamDbUrl": "https://steamdb.info/app/1145030/",
-      "latestPatchTitle": "ef - the latter tale. is now available in Chinese!",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463727654",
-      "latestPatchPublishedAt": "2026-12-17T04:49:28+00:00",
+      "appId": 1144300,
+      "steamDbUrl": "https://steamdb.info/app/1144300/",
+      "latestPatchTitle": "Bokuten – Why I Became an Angel is 60% OFF for One Week!",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1823191198612039",
+      "latestPatchPublishedAt": "2026-02-02T18:11:22+00:00",
       "status": "ok"
     },
     {
       "game": "Escape From Tarkov",
       "appId": 3932890,
       "steamDbUrl": "https://steamdb.info/app/3932890/",
-      "latestPatchTitle": "Серверы Escape from Tarkov заработали после почти 28 часов простоя",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137131319",
-      "latestPatchPublishedAt": "2026-12-14T22:28:54+00:00",
+      "latestPatchTitle": "Christmas discounts!",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463732421",
+      "latestPatchPublishedAt": "2026-12-17T18:07:47+00:00",
       "status": "ok"
     },
     {
@@ -252,9 +252,9 @@
       "game": "Gray Zone Warfare",
       "appId": 2479810,
       "steamDbUrl": "https://steamdb.info/app/2479810/",
-      "latestPatchTitle": "Share Your Best GZW Clips & Win Alienware Gaming Gear",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463731928",
-      "latestPatchPublishedAt": "2026-12-17T18:02:11+00:00",
+      "latestPatchTitle": "Celebrate the Holidays with 35% Off Gray Zone Warfare",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463733015",
+      "latestPatchPublishedAt": "2026-12-17T19:00:57+00:00",
       "status": "ok"
     },
     {
@@ -333,9 +333,9 @@
       "game": "Palworld",
       "appId": 1623730,
       "steamDbUrl": "https://steamdb.info/app/1623730/",
-      "latestPatchTitle": "Palworld Nominated for Two Steam Awards! Cast Your Votes!",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463731254",
-      "latestPatchPublishedAt": "2026-12-17T18:00:35+00:00",
+      "latestPatchTitle": "Palworld Is 30% OFF in the Steam Winter Sale!",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463732475",
+      "latestPatchPublishedAt": "2026-12-17T18:09:14+00:00",
       "status": "ok"
     },
     {
@@ -351,9 +351,9 @@
       "game": "Rust",
       "appId": 252490,
       "steamDbUrl": "https://steamdb.info/app/252490/",
-      "latestPatchTitle": "For Rust's 13th birthday, the survival game gets a new subscription, a tech-tree shakeup, and tattoos",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PCGamesN/1851095567579575",
-      "latestPatchPublishedAt": "2026-12-04T17:33:07+00:00",
+      "latestPatchTitle": "ROAM ALONe - Rustmas 2026",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463732743",
+      "latestPatchPublishedAt": "2026-12-17T18:26:24+00:00",
       "status": "ok"
     },
     {
