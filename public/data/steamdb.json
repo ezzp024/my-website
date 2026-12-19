@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-12-19T06:21:32.150115+00:00",
+  "generatedAt": "2026-12-19T12:37:52.565631+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -297,9 +297,9 @@
       "game": "Naraka",
       "appId": 1203220,
       "steamDbUrl": "https://steamdb.info/app/1203220/",
-      "latestPatchTitle": "NARAKA: BLADEPOINT Banned Players List December 15th",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137133184",
-      "latestPatchPublishedAt": "2026-12-15T11:38:51+00:00",
+      "latestPatchTitle": "CLAIM 8 CRATES TO OPEN UP TO 3 COSMETICS! | NARAKA FEST 2026",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463740843",
+      "latestPatchPublishedAt": "2026-12-19T10:00:23+00:00",
       "status": "ok"
     },
     {
@@ -414,9 +414,9 @@
       "game": "The Isle Evrima",
       "appId": 376210,
       "steamDbUrl": "https://steamdb.info/app/376210/",
-      "latestPatchTitle": "Patch 0.22.164 is now available!",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852992396",
-      "latestPatchPublishedAt": "2026-11-28T06:46:18+00:00",
+      "latestPatchTitle": "Patch 0.22.198 now available!",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463740548",
+      "latestPatchPublishedAt": "2026-12-19T07:51:27+00:00",
       "status": "ok"
     },
     {
@@ -432,9 +432,9 @@
       "game": "WarThunder",
       "appId": 236390,
       "steamDbUrl": "https://steamdb.info/app/236390/",
-      "latestPatchTitle": "New Year’s Action Movie: HIMAG",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463737288",
-      "latestPatchPublishedAt": "2026-12-18T14:01:09+00:00",
+      "latestPatchTitle": "Infantry in War Thunder: Testing Confrontation in the Fourth Phase!",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463740432",
+      "latestPatchPublishedAt": "2026-12-19T07:00:24+00:00",
       "status": "ok"
     }
   ]
