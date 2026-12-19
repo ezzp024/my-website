@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-12-19T12:37:52.565631+00:00",
+  "generatedAt": "2026-12-19T17:16:45.766421+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -18,7 +18,7 @@
       "game": "ARK Survival Ascended",
       "appId": 2399830,
       "steamDbUrl": "https://steamdb.info/app/2399830/",
-      "latestPatchTitle": "Community Crunch 536: Silent Night? Not on the ARK.",
+      "latestPatchTitle": "Community Crunch 536: ’Tis the Season for Loot!",
       "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463739961",
       "latestPatchPublishedAt": "2026-12-19T02:40:29+00:00",
       "status": "ok"
