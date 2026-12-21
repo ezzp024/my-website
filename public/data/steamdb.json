@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-12-21T14:57:39.290250+00:00",
+  "generatedAt": "2026-12-21T22:24:33.987882+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -81,18 +81,18 @@
       "game": "Arma 3",
       "appId": 107410,
       "steamDbUrl": "https://steamdb.info/app/107410/",
-      "latestPatchTitle": "Community Radar #63",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567578572",
-      "latestPatchPublishedAt": "2026-12-04T15:15:11+00:00",
+      "latestPatchTitle": "Steam Winter Sale 2026",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463748276",
+      "latestPatchPublishedAt": "2026-12-21T16:00:16+00:00",
       "status": "ok"
     },
     {
       "game": "Arma Reforger",
       "appId": 1874880,
       "steamDbUrl": "https://steamdb.info/app/1874880/",
-      "latestPatchTitle": "1.9.0.47 Update",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137114379",
-      "latestPatchPublishedAt": "2026-12-10T12:55:18+00:00",
+      "latestPatchTitle": "Steam Winter Sale 2026",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463748282",
+      "latestPatchPublishedAt": "2026-12-21T16:00:18+00:00",
       "status": "ok"
     },
     {
@@ -207,9 +207,9 @@
       "game": "Dune Awakening",
       "appId": 1172710,
       "steamDbUrl": "https://steamdb.info/app/1172710/",
-      "latestPatchTitle": "Dune: Awakening - 1.6.05.1 Hotfix",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463746935",
-      "latestPatchPublishedAt": "2026-12-21T09:05:32+00:00",
+      "latestPatchTitle": "Announcing our next major feature: Companions",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463748042",
+      "latestPatchPublishedAt": "2026-12-21T15:11:43+00:00",
       "status": "ok"
     },
     {
