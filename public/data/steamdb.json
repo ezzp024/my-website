@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-12-21T00:28:41.979486+00:00",
+  "generatedAt": "2026-12-21T06:04:25.338015+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -297,9 +297,9 @@
       "game": "Naraka",
       "appId": 1203220,
       "steamDbUrl": "https://steamdb.info/app/1203220/",
-      "latestPatchTitle": "CLAIM 8 CRATES TO OPEN UP TO 3 COSMETICS! | NARAKA FEST 2026",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463740843",
-      "latestPatchPublishedAt": "2026-12-19T10:00:23+00:00",
+      "latestPatchTitle": "Good news! 20GB lighter and download the game to claim Devourer Treasure x10.",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463746098",
+      "latestPatchPublishedAt": "2026-12-21T03:01:18+00:00",
       "status": "ok"
     },
     {
@@ -432,9 +432,9 @@
       "game": "WarThunder",
       "appId": 236390,
       "steamDbUrl": "https://steamdb.info/app/236390/",
-      "latestPatchTitle": "Infantry in War Thunder: Testing Confrontation in the Fourth Phase!",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463740432",
-      "latestPatchPublishedAt": "2026-12-19T07:00:24+00:00",
+      "latestPatchTitle": "В War Thunder переработают звуки пехотных боёв и настройки управления - противников станет проще услышать в зданиях",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463746369",
+      "latestPatchPublishedAt": "2026-12-21T05:16:28+00:00",
       "status": "ok"
     }
   ]
