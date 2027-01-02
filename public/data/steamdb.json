@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2027-01-01T23:58:49.512719+00:00",
+  "generatedAt": "2027-01-02T05:30:52.691874+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -432,9 +432,9 @@
       "game": "WarThunder",
       "appId": 236390,
       "steamDbUrl": "https://steamdb.info/app/236390/",
-      "latestPatchTitle": "Update 2.63.0.54",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463781857",
-      "latestPatchPublishedAt": "2026-12-31T12:47:57+00:00",
+      "latestPatchTitle": "Screenshot Competition – Maximum Firepower!",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463786973",
+      "latestPatchPublishedAt": "2027-01-02T04:08:06+00:00",
       "status": "ok"
     }
   ]
